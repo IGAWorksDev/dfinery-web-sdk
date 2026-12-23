@@ -1,3 +1,5 @@
+export declare const SDK_NAME: "Dfinery Web SDK";
+
 export declare const DFEvent: {
   readonly LOGIN: "df_login";
   readonly LOGOUT: "df_logout";
@@ -94,6 +96,7 @@ export declare const Dfinery: {
   readonly Event: typeof DFEvent;
   readonly EventProperty: typeof DFEventProperty;
   readonly LogLevel: typeof DFLogLevel;
+  readonly SDK_NAME: typeof SDK_NAME;
   init(serviceId: string, options?: {
     shareSubdomainCookie?: boolean;
     logEnable?: boolean;
@@ -102,6 +105,7 @@ export declare const Dfinery: {
     traceListener?: (message: string, logLevel?: typeof DFLogLevel[keyof typeof DFLogLevel]) => void;
   } | null): Promise<void>;
   onInitialized(callback: () => void): Promise<void>;
+  getSdkVersion(): string;
   getCookieId(): string;
   logEvent(eventName: typeof DFEvent[keyof typeof DFEvent] | string, properties?: Record<string, unknown> | null): Promise<void>;
   isSDKEnabled(): boolean;

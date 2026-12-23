@@ -10,5 +10,6 @@ export const DFUserProfile = sdk.DFUserProfile;
 export const DFGender = sdk.DFGender;
 export const DFLogLevel = sdk.DFLogLevel;
 export const DFConfig = sdk.DFConfig;
+export const SDK_NAME = sdk.SDK_NAME;
 
 export default sdk.default || sdk.Dfinery;
